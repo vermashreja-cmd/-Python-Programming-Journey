@@ -25,17 +25,42 @@ The aim is to strengthen my fundamentals, improve problem-solving skills and gra
 
 💻 Projects
 
-Project| Description
-🧮 Calculator| Basic arithmetic operations
-🎯 Number Guessing Game| An interactive guessing game
-📖 Student Grade Manager| Managing student marks and grades
-🔐 Password Generator| Generating random passwords
-📝 To-Do List| A simple task management application
-💰 Expense Tracker| Recording and managing expenses
-📊 Data Analysis| Exploring and analysing datasets
-🤖 ML Experiments| Exploring basic machine learning concepts
+A collection of Python programs and mini-projects built through practice and experimentation.
 
-More projects coming as I continue learning!
+01. 🧮 Calculator
+
+A simple calculator that performs basic arithmetic operations.
+
+02. 🎯 Number Guessing Game
+
+An interactive game where users try to guess a randomly generated number.
+
+03. 📖 Student Grade Manager
+
+A program to manage student marks and calculate grades.
+
+04. 🔐 Password Generator
+
+Generates random passwords using different characters.
+
+05. 📝 To-Do List
+
+A simple application for organising and managing daily tasks.
+
+06. 💰 Expense Tracker
+
+Helps record and manage daily expenses.
+
+07. 📊 Data Analysis
+
+Exploring and analysing datasets using Python libraries.
+
+08. 🤖 Machine Learning Experiments
+
+Learning and experimenting with basic machine learning concepts.
+
+More projects will be added as I continue learning and exploring Python.
+
 
 🛠️ Tools & Technologies
 
