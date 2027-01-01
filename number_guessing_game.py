@@ -45,7 +45,7 @@ while True:
         print("Too low! Try a higher number.")
 
     elif guess > secret_number:
-        print("Too high! Try a lower number.")
+        print("Too high! Try a lower number")
 
     else:
         print("\nCongratulations! You guessed it correctly!")
